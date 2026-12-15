@@ -24,7 +24,7 @@
 
 **React 技能** 是一组 AI 编码智能体技能，属于 [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) 生态，由 [PartMe.AI](https://github.com/partme-ai) 维护。
 
-本包包含 **6 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
+本包包含 **7 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
 
 ## 📦 安装
 
@@ -38,16 +38,17 @@ npx skills add full-stack-skills/react-skills
 npx skills add full-stack-skills/react-skills --skill <skill-name>
 ```
 
-## 🎯 技能列表 (6)
+## 🎯 技能列表 (7)
 
 | 技能 | 描述 |
 |------|------|
-| `nextjs` | Guidance for Next.js using the official docs at nextjs.org/docs. Use when the user needs Next.js concepts, configurat... |
+| `react-nextjs` | Guidance for Next.js using the official docs at nextjs.org/docs. Use when the user needs Next.js concepts, configurat... |
 | `react-hooks` | Provides comprehensive guidance for React Hooks including useState, useEffect, useContext, useReducer, useMemo, useCa... |
-| `react-native-project-creater` | Provides one-command project creation for React Native including project initialization, configuration, and template ... |
+| `react-native-project-creator` | Provides one-command project creation for React Native including project initialization, configuration, and template ... |
 | `react-native` | Provides comprehensive guidance for React Native development including components, navigation, native modules, platfo... |
 | `react` | Provides comprehensive guidance for React development including components, JSX, props, state, hooks, context, perfor... |
-| `redux` | Provides comprehensive guidance for Redux state management including stores, actions, reducers, middleware, selectors... |
+| `react-redux` | Provides comprehensive guidance for Redux state management including stores, actions, reducers, middleware, selectors... |
+| `react-ai-elements` | 用 AI Elements 构建 React 对话界面。 |
 
 ## 🤖 支持的智能体
 

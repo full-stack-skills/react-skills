@@ -1,5 +1,5 @@
 ---
-name: react-native-project-creater
+name: react-native-project-creator
 description: Provides one-command project creation for React Native including project initialization, configuration, and template generation. Use when the user asks about creating React Native projects, needs to initialize a new React Native project, or generate React Native project structure.
 license: Apache-2.0
 ---

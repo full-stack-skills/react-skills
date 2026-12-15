@@ -1,5 +1,5 @@
 ---
-name: redux
+name: react-redux
 description: Provides comprehensive guidance for Redux state management including stores, actions, reducers, middleware, selectors, and Redux Toolkit. Use when the user asks about Redux, needs to manage global state, implement Redux patterns, or work with Redux middleware.
 license: Apache-2.0
 ---

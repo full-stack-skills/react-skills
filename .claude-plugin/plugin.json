@@ -10,11 +10,12 @@
   "repository": "https://github.com/full-stack-skills/react-skills",
   "source": "./",
   "skills": [
-    "./skills/nextjs",
+    "./skills/react-nextjs",
     "./skills/react-hooks",
-    "./skills/react-native-project-creater",
+    "./skills/react-native-project-creator",
     "./skills/react-native",
     "./skills/react",
-    "./skills/redux"
+    "./skills/react-redux",
+    "./skills/react-ai-elements"
   ]
 }

@@ -1,5 +1,5 @@
 ---
-name: nextjs
+name: react-nextjs
 description: Guidance for Next.js using the official docs at nextjs.org/docs. Use when the user needs Next.js concepts, configuration, routing, data fetching, or API reference details.
 license: Apache-2.0
 ---

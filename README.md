@@ -24,7 +24,7 @@ English | [简体中文](./README.zh-CN.md)
 
 **React Skills** is a curated collection of Agent Skills for AI coding agents, part of the [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) ecosystem maintained by [PartMe.AI](https://github.com/partme-ai).
 
-This package includes **6 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
+This package includes **7 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
 
 ## 📦 Install
 
@@ -38,16 +38,17 @@ Or install specific skills:
 npx skills add full-stack-skills/react-skills --skill <skill-name>
 ```
 
-## 🎯 Skills (6)
+## 🎯 Skills (7)
 
 | Skill | Description |
 |-------|-------------|
-| `nextjs` | Guidance for Next.js using the official docs at nextjs.org/docs. Use when the user needs Next.js concepts, configurat... |
+| `react-nextjs` | Guidance for Next.js using the official docs at nextjs.org/docs. Use when the user needs Next.js concepts, configurat... |
 | `react-hooks` | Provides comprehensive guidance for React Hooks including useState, useEffect, useContext, useReducer, useMemo, useCa... |
-| `react-native-project-creater` | Provides one-command project creation for React Native including project initialization, configuration, and template ... |
+| `react-native-project-creator` | Provides one-command project creation for React Native including project initialization, configuration, and template ... |
 | `react-native` | Provides comprehensive guidance for React Native development including components, navigation, native modules, platfo... |
 | `react` | Provides comprehensive guidance for React development including components, JSX, props, state, hooks, context, perfor... |
-| `redux` | Provides comprehensive guidance for Redux state management including stores, actions, reducers, middleware, selectors... |
+| `react-redux` | Provides comprehensive guidance for Redux state management including stores, actions, reducers, middleware, selectors... |
+| `react-ai-elements` | Build React chat interfaces with AI Elements. |
 
 ## 🤖 Supported Agents
 
